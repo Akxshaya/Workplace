@@ -1,6 +1,6 @@
 """Phase 3 - Run every query in sql/queries.sql.
 
-Prints each result and saves it as a CSV in data/sql_results/ (handy for screenshots and the README).
+Prints each result and saves it as a CSV in data/sql_results/ 
 
 Run (from the 'workplace' folder, after phase3_build_database.py):
     python3 scripts/phase3_run_queries.py
