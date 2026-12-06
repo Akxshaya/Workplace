@@ -53,23 +53,6 @@ The full write-up, with recommendations, is in [`reports/`](reports/).
 | 6. Present | Three-page interactive dashboard: overview, workplace factors, global context. | Tableau Public |
 | 7. Report | Findings, recommendations and limitations written for an HR audience. | — |
 
-## Repository layout
-
-```
-mind-the-workplace/
-├── data/
-│   ├── raw/              downloaded files, never edited (manifest.csv lists sources)
-│   ├── clean/            survey_clean.csv, cleaning_log.csv, data_dictionary.csv
-│   ├── sql_results/      output of each SQL query (Q1–Q14)
-│   ├── descriptive_rates.csv
-│   ├── statistical_tests.csv
-│   └── mind_the_workplace.db
-├── scripts/              Python scripts, one per phase
-├── sql/                  schema.sql and queries.sql
-├── excel/                workbook, pivot tables, formula checks, screenshots
-├── dashboard/            Tableau workbook and screenshots
-└── reports/              findings report and charts
-```
 
 ## Run it yourself
 
@@ -107,6 +90,6 @@ This is aggregate analysis of anonymous, public survey data. It is not medical a
 
 ## About me
 
-I’m [Your name], a data analyst building a portfolio through self-directed projects. This one is my end-to-end showcase: collection, cleaning, SQL, statistics, Excel and dashboards.
+I’m Akshaya, a data analyst building a portfolio through self-directed projects. This one is my end-to-end showcase: collection, cleaning, SQL, statistics, Excel and dashboards.
 
-[LinkedIn](YOUR-LINKEDIN) · [Email](mailto:YOUR-EMAIL)
+[LinkedIn](linkedin.com/in/akshaya-sivanandhini) · [Email](akshayasivanandhini@gmail.com)
