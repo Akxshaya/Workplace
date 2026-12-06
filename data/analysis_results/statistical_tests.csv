@@ -1,0 +1,7 @@
+test,variable,n,statistic,p_value,effect_size,reading
+Chi-square,Employer mental health benefits,3782,222.6,<0.001,0.243,small effect (Cramer's V)
+Chi-square,Anonymity protected,3944,32.7,<0.001,0.091,negligible effect (Cramer's V)
+Chi-square,Family history of mental illness,4695,784.4,<0.001,0.409,medium effect (Cramer's V)
+Spearman,treatment rate vs health spending per person,12,0.5,0.095,0.5,"moderate positive, not significant"
+Spearman,treatment rate vs GDP per person,12,0.57,0.055,0.57,"moderate positive, not significant"
+Spearman,treatment rate vs psychiatrists per 100k,9,0.07,0.862,0.07,"weak positive, not significant"

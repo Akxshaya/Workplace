@@ -1,0 +1,18 @@
+file,source_url,size_kb,saved_at
+osmi_research_page.html,https://osmhhelp.org/research.html,25.5,2026-11-05 15:41
+owid_psychiatrists_per_100k.csv,https://ourworldindata.org/grapher/psychiatrists-working-in-the-mental-health-sector.csv?csvType=full,2.9,2026-11-05 15:41
+survey/2014/Mental Health in Tech Survey (Responses) - Form Responses 1.csv,https://docs.google.com/spreadsheets/d/1cr65P3ciL2tD4W4KOCTz4Ik67iD52S_DKHXypqgta2o/edit?usp=sharing,237.3,2026-11-05 15:47
+survey/2016/mental-heath-in-tech-2016_20161114.csv,https://www.kaggle.com/osmi/mental-health-in-tech-2016,1078.3,2026-11-05 15:46
+survey/2017/OSMI Mental Health in Tech Survey 2017.csv,https://www.kaggle.com/osmihelp/osmi-mental-health-in-tech-survey-2017,799.3,2026-11-05 15:45
+survey/2018/OSMI Mental Health in Tech Survey 2018.csv,https://www.kaggle.com/osmihelp/osmi-mental-health-in-tech-survey-2018,482.4,2026-11-05 15:45
+survey/2019/OSMI 2019 Mental Health in Tech Survey Results - OSMI Mental Health in Tech Survey 2019.csv,https://www.kaggle.com/osmihelp/osmi-mental-health-in-tech-survey-2019,368.6,2026-11-05 15:44
+survey/2020/OSMI 2020 Mental Health in Tech Survey Results .csv,https://www.kaggle.com/osmihelp/osmi-2020-mental-health-in-tech-survey-results,175.7,2026-11-05 15:44
+survey/2021/OSMI 2021 Mental Health in Tech Survey Results .csv,https://www.kaggle.com/datasets/osmihelp/osmh-2021-mental-health-in-tech-survey-results,133.0,2026-11-05 15:44
+survey/2022/responses-2.csv,https://www.kaggle.com/datasets/osmihelp/osmh-mental-health-in-tech-survey-2022,152.6,2026-11-05 15:43
+survey/2023/responses.csv,https://www.kaggle.com/datasets/osmihelp/osmi-mental-health-in-tech-survey-2023,19.9,2026-11-05 15:42
+survey_sources.csv,created by this script,0.7,2026-11-05 15:41
+survey_status.csv,created by this script,0.8,2026-11-05 15:47
+worldbank_NY.GDP.PCAP.CD.json,https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD,995.9,2026-11-05 15:41
+worldbank_SH.XPD.CHEX.PC.CD.json,https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD,1053.8,2026-11-05 15:41
+worldbank_SL.UEM.TOTL.ZS.json,https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS,1074.7,2026-11-05 15:41
+worldbank_indicators_long.csv,created by this script,432.9,2026-11-05 15:41

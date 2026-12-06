@@ -1,0 +1,11 @@
+gender,age_group,with_condition,untreated,gap_pct
+Male,18-24,60,13,21.7
+Male,45-54,78,8,10.3
+Male,35-44,309,28,9.1
+Female,18-24,48,4,8.3
+Male,25-34,343,22,6.4
+Female,25-34,246,14,5.7
+Male,55+,22,1,4.5
+Female,35-44,124,4,3.2
+Other / non-binary,25-34,39,1,2.6
+Female,45-54,51,1,2.0

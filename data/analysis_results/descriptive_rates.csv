@@ -1,0 +1,43 @@
+factor,level,n,rate_pct,ci_low,ci_high
+Overall,All respondents,4695,56.1,54.7,57.6
+Employer mental health benefits,Yes,1901,67.5,65.4,69.6
+Employer mental health benefits,No,751,45.9,42.4,49.5
+Employer mental health benefits,Don't know,1130,41.9,39.1,44.8
+Anonymity protected,Yes,1224,62.4,59.7,65.1
+Anonymity protected,No,231,49.4,43.0,55.8
+Anonymity protected,Don't know,2489,53.2,51.2,55.1
+Ease of taking leave,Easy,1731,53.6,51.2,55.9
+Ease of taking leave,Neutral,395,59.7,54.8,64.5
+Ease of taking leave,Difficult,862,65.2,62.0,68.3
+Ease of taking leave,Don't know,956,49.8,46.6,53.0
+Company size,Small (1-25),853,50.8,47.4,54.1
+Company size,Medium (26-500),1747,56.4,54.0,58.7
+Company size,Large (500+),1344,58.3,55.6,60.9
+Remote work (2014 and 2016 only),Yes,485,53.8,49.4,58.2
+Remote work (2014 and 2016 only),Sometimes,611,58.9,55.0,62.8
+Remote work (2014 and 2016 only),No,1147,51.1,48.2,54.0
+Family history of mental illness,Yes,2025,76.8,74.9,78.6
+Family history of mental illness,No,1935,32.8,30.8,34.9
+Family history of mental illness,Don't know,735,60.7,57.1,64.1
+Age group,18-24,468,47.6,43.2,52.2
+Age group,25-34,2263,55.5,53.5,57.6
+Age group,35-44,1421,58.1,55.5,60.7
+Age group,45-54,402,60.0,55.1,64.6
+Age group,55+,118,63.6,54.6,71.7
+Survey year,2014,1262,50.6,47.8,53.3
+Survey year,2016,1433,58.5,56.0,61.1
+Survey year,2017,756,60.3,56.8,63.7
+Survey year,2018,417,63.1,58.3,67.6
+Survey year,2019,352,61.6,56.5,66.6
+Survey year,2020,180,45.6,38.4,52.8
+Survey year,2021,131,48.9,40.5,57.3
+Survey year,2022,164,47.0,39.5,54.6
+Treatment gap overall,All,1377,7.2,5.9,8.7
+Treatment gap by gender,Male,813,9.0,7.2,11.1
+Treatment gap by gender,Female,485,4.7,3.2,7.0
+Treatment gap by gender,Other / non-binary,63,3.2,0.9,10.9
+Treatment gap by age group,18-24,119,16.0,10.5,23.6
+Treatment gap by age group,25-34,633,5.8,4.3,8.0
+Treatment gap by age group,35-44,450,7.1,5.1,9.9
+Treatment gap by age group,45-54,131,6.9,3.7,12.5
+Treatment gap by age group,55+,37,2.7,0.5,13.8

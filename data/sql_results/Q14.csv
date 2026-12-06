@@ -1,0 +1,10 @@
+company_size_group,benefits,n,pct_sought_treatment
+Small (1-25),Don't know,256,43.4
+Small (1-25),No,320,45.3
+Small (1-25),Yes,215,65.6
+Medium (26-500),Don't know,553,42.0
+Medium (26-500),No,303,46.2
+Medium (26-500),Yes,836,69.0
+Large (500+),Don't know,321,40.8
+Large (500+),No,128,46.9
+Large (500+),Yes,850,66.5

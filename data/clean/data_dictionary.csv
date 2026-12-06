@@ -1,0 +1,19 @@
+column,meaning
+respondent_id,Unique number given to each row by this script
+year,"Survey year (2014, 2016-2022)"
+age,Age in years; blank if outside 18-75
+age_group,"18-24, 25-34, 35-44, 45-54, 55+"
+gender,"Male, Female, Other / non-binary, or Not answered (grouped from free text)"
+country,Country the respondent lives in
+self_employed,Yes / No
+company_size,Number of employees at the respondent's employer
+company_size_group,"Small (1-25), Medium (26-500), Large (500+)"
+benefits,Does the employer provide mental health benefits? Yes / No / Don't know / Not eligible
+anonymity,Is anonymity protected if you use mental health resources? Yes / No / Don't know
+leave_ease,How easy is it to take medical leave for mental health? Easy / Neutral / Difficult / Don't know
+family_history,Family history of mental illness? Yes / No / Don't know
+remote_work,Works remotely? Only asked in 2014 and 2016 (Yes / Sometimes / No)
+current_condition,Currently has a mental health condition? Yes / No / Maybe / Don't know (not asked in 2014)
+sought_treatment,"1 = has sought treatment, 0 = has not (wording differs slightly by year)"
+treatment_gap,"1 = has a condition but no treatment, 0 = has a condition and treatment, blank = n/a"
+(special values),"'Not answered' = left blank; 'Not applicable' = self-employed, skipped employer question; 'Not asked' = question not in that year's survey"

@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Research :: Open Sourcing Mental Health - Changing how we talk about mental health in the tech community - Stronger Than Fear</title>
+
+    <meta property="og:url" content="https://osmhhelp.org/research" />
+    <meta property="og:title" content="Research :: Open Sourcing Mental Health - Changing how we talk about mental health in the tech community - Stronger Than Fear" />
+    <meta property="og:description" content="Research OSMH/OSMI Mental Health in Tech Survey 2024 Help grow our research by taking our 2024 survey! The survey will close on December 31st, 2024 and we will share the results under Creative Commons Attribution-ShareAlike 4.0 International. Take..." />
+    <meta property="og:image" content="https://osmhhelp.org/assets/img/osmh-badge-red.png" />
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@osmhhelp">
+    <meta name="twitter:title" content="Research :: Open Sourcing Mental Health - Changing how we talk about mental health in the tech community - Stronger Than Fear">
+    <meta name="twitter:description" content="Research OSMH/OSMI Mental Health in Tech Survey 2024 Help grow our research by taking our 2024 survey! The survey will close on December 31st, 2024 and we will share the results under Creative Commons Attribution-ShareAlike 4.0 International. Take...">
+    <meta name="twitter:image" content="https://osmhhelp.org/assets/img/osmh-badge-red.png">
+
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/img/icons/Icon-72@2x.png">
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/img/icons/Icon@2x.png">
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/img/icons/Icon-72.png">
+    <link rel="apple-touch-icon-precomposed" href="assets/img/icons/Icon.png">
+    <link rel="shortcut icon" href="assets/img/icons/favIcon_48x48.ico">
+
+    <link href='https://fonts.googleapis.com/css?family=Oswald|Merriweather:400,300italic,700,300' rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" href="site/themes/osmi/css/osmi.css%3Fv=1667672758.css">
+
+    <!-- heap -->
+    <script type="text/javascript">
+        window.heap=window.heap||[],heap.load=function(e,t){window.heap.appid=e,window.heap.config=t=t||{};var r=t.forceSSL||"https:"===document.location.protocol,a=document.createElement("script");a.type="text/javascript",a.async=!0,a.src=(r?"https:":"http:")+"//cdn.heapanalytics.com/js/heap-"+e+".js";var n=document.getElementsByTagName("script")[0];n.parentNode.insertBefore(a,n);for(var o=function(e){return function(){heap.push([e].concat(Array.prototype.slice.call(arguments,0)))}},p=["addEventProperties","addUserProperties","clearEventProperties","identify","removeEventProperty","setEventProperties","track","unsetEventProperty"],c=0;c<p.length;c++)heap[p[c]]=o(p[c])};
+        heap.load("906667300");
+    </script>
+</head>
+<body id="app" class="">
+<div id="logo" class="abs-img-container hidden-xs"><img src="assets/img/osmh-logo-big.png" class="img-responsive"></div>
+<div id="logo-translucent" class="abs-img-container"><img src="assets/img/osmh-logo-translucent.png" class="img-responsive"></div>
+
+<nav class="navbar navbar-inverse navbar-fixed-top">
+    <div class="container">
+        <!-- Brand and toggle get grouped for better mobile display -->
+        <div class="navbar-header">
+            <a class="navbar-brand btn btn-link navbar-btn" href="index.html">
+                <img src="assets/img/osmh-logo-white-horiz-brand.png" class="img-responsive">
+            </a>
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#topmenu-navbar" aria-expanded="false">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class="collapse navbar-collapse" id="topmenu-navbar">
+            <ul class="nav nvbar-nav navbar-right">
+
+            </ul>
+            <ul class="nav navbar-nav navbar-right">
+                                <li >
+                                            <a href="blog.html"  class="btn btn-link navbar-btn ">Blog</a>
+                                                        </li>
+                                <li class="dropdown">
+                                            <a href="research.html#" class="btn btn-link navbar-btn dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">About <span class="caret"></span></a>
+                                                                <ul class="dropdown-menu">                <li >
+                                            <a href="about/about-osmi.html"  class="btn btn-link navbar-btn ">About OSMH</a>
+                                                        </li>
+                                <li >
+                                            <a href="blog.html"  class="btn btn-link navbar-btn ">OSMH Blog</a>
+                                                        </li>
+                                <li >
+                                            <a href="about/events-calendar.html"  class="btn btn-link navbar-btn ">Events Calendar</a>
+                                                        </li>
+                                <li >
+                                            <a href="stories.html"  class="btn btn-link navbar-btn ">OSMH Stories</a>
+                                                        </li>
+                                <li >
+                                            <a href="supporters.html"  class="btn btn-link navbar-btn ">Corporate Partners</a>
+                                                        </li>
+                                <li >
+                                            <a href="about/contact-us.html"  class="btn btn-link navbar-btn ">Contact Us</a>
+                                                        </li>
+                </ul>
+                                    </li>
+                                <li >
+                                            <a href="talks.html"  class="btn btn-link navbar-btn ">Videos</a>
+                                                        </li>
+                                <li >
+                                            <a href="research.html"  class="btn btn-link navbar-btn active">Research</a>
+                                                        </li>
+                                <li >
+                                            <a href="resources/index.html"  class="btn btn-link navbar-btn ">Resources</a>
+                                                        </li>
+                                <li >
+                                            <a href="https://forums.osmihelp.org"  class="btn btn-link navbar-btn ">Forums</a>
+                                                        </li>
+                                <li class="dropdown">
+                                            <a href="research.html#" class="btn btn-link navbar-btn dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Help us <span class="caret"></span></a>
+                                                                <ul class="dropdown-menu">                <li >
+                                            <a href="/cdn-cgi/l/email-protection#4e272028210e213d2327262b223e60213c29713d3b2c242b2d3a73076b7c7e392f203a6b7c7e3a216b7c7e3821223b203a2b2b3c" class="btn btn-link navbar-btn ">Volunteer</a>
+                                                        </li>
+                                <li >
+                                            <a href="https://osmhhelp.org/sponsor"  class="btn btn-link navbar-btn ">Partner with OSMH</a>
+                                                        </li>
+                </ul>
+                                    </li>
+                
+
+                <li><a class="btn btn-primary navbar-btn" id='navbar-donate-btn' href="donate.html">Donate</a></li>
+                <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src='https://osmihelp.kindful.com/embeds/70d9590f-f925-4bac-b084-b225f03f9214/init.js' data-embed-id='70d9590f-f925-4bac-b084-b225f03f9214' data-lookup-type='jquery-selector' data-lookup-value='#navbar-donate-btn' data-styles-off='true'></script>
+
+            </ul>
+        </div><!-- /.navbar-collapse -->
+    </div><!-- /.container -->
+</nav>
+<div class="container content-container" id="Research">
+    <div class="row">
+        <div class="col-xs-12">
+            <h1 class="content-header"><i class="fa fa-flask"></i> Research</h1>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-sm-10 col-sm-offset-1 col-xs-12 col-content">
+            <h3 class="no-lead-padding content-header">OSMI Mental Health in Tech Survey</h3>
+            <h3>2024</h3>
+            <p>Help grow our research by taking our 2024 survey! The survey will close on December 31st, 2024 and we will share the results under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International.</a></p>
+            <p>
+                <a class="btn btn-primary" href="https://osmi.typeform.com/to/J2BUXaoK" target="_blank"><i class="fa fa-table"></i> Take The Survey</a>
+            </p>
+
+            <hr />
+            <h3>2023</h3>
+            <p>
+                <a class="btn btn-primary" href="https://www.kaggle.com/datasets/osmihelp/osmi-mental-health-in-tech-survey-2023"><i class="fa fa-table"></i> Get raw data</a>
+                <a class="btn btn-primary" href="https://osmi.typeform.com/report/qYwFo8nk/OC7AHqE2UEw9hx5R"><i class="fa fa-bar-chart"></i> View the 2023 basic report</a>
+            </p>
+
+            <div class="panel panel-info">
+                <div class="panel-body">
+                    <p class="text-info">
+                        <i class="fa fa-pull-left fa-3x fa-creative-commons"></i>
+                        <small>These works are licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</a>.</small>
+                    </p>
+                </div>
+            </div>
+
+            <hr />
+            <h3>2022</h3>
+            <p>
+                <a class="btn btn-primary" href="https://www.kaggle.com/datasets/osmihelp/osmh-mental-health-in-tech-survey-2022"><i class="fa fa-table"></i> Get the 2022 raw data</a>
+                <a class="btn btn-primary" href="https://osmi.typeform.com/report/rgU7eKxq/oXuVZiKgQdnE64my"><i class="fa fa-bar-chart"></i> View the 2022 basic report</a>
+            </p>
+
+            <div class="panel panel-info">
+                <div class="panel-body">
+                    <p class="text-info">
+                        <i class="fa fa-pull-left fa-3x fa-creative-commons"></i>
+                        <small>These works are licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</a>.</small>
+                    </p>
+                </div>
+            </div>
+
+            <hr />
+            <h3>2021</h3>
+            <p>In an unprecendented year, the 2021 survey aimed to measure attitudes towards mental health
+                in the tech workplace, and examine the frequency of mental health disorders among tech workers.</p>
+            <p>
+                <a class="btn btn-primary" href="https://www.kaggle.com/datasets/osmihelp/osmh-2021-mental-health-in-tech-survey-results"><i class="fa fa-table"></i> Get the 2021 raw data</a>
+                <a class="btn btn-primary" href="https://osmi.typeform.com/report/Fja7Jb9K/t5F4sKEyeGhGgU7V"><i class="fa fa-bar-chart"></i> View the 2021 basic report</a>
+            </p>
+
+            <div class="panel panel-info">
+                <div class="panel-body">
+                    <p class="text-info">
+                        <i class="fa fa-pull-left fa-3x fa-creative-commons"></i>
+                        <small>These works are licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</a>.</small>
+                    </p>
+                </div>
+            </div>
+
+            <hr />
+            <h3>2020</h3>
+            <p>In a rough year we only had 180 responses, the 2020 survey aimed to measure attitudes towards mental health
+                in the tech workplace, and examine the frequency of mental health disorders among tech workers.</p>
+            <p>
+                <a class="btn btn-primary" href="https://www.kaggle.com/osmihelp/osmi-2020-mental-health-in-tech-survey-results"><i class="fa fa-table"></i> Get the 2020 raw data</a>
+                <a class="btn btn-primary" href="https://osmi.typeform.com/report/A7mlxC/itVHRYbNRnPqDI9C"><i class="fa fa-bar-chart"></i> View the 2020 basic report</a>
+            </p>
+
+            <div class="panel panel-info">
+                <div class="panel-body">
+                    <p class="text-info">
+                        <i class="fa fa-pull-left fa-3x fa-creative-commons"></i>
+                        <small>These works are licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</a>.</small>
+                    </p>
+                </div>
+            </div>
+
+            <hr />
+            <h3>2019</h3>
+            <p>With over 350 responses, the 2019 survey aimed to measure attitudes towards mental health
+                in the tech workplace, and examine the frequency of mental health disorders among tech workers.</p>
+            <p>
+                <a class="btn btn-primary" href="https://www.kaggle.com/osmihelp/osmi-mental-health-in-tech-survey-2019"><i class="fa fa-table"></i> Get the 2019 raw data</a>
+                <a class="btn btn-primary" href="https://osmi.typeform.com/report/E1aoi6/8lZTgmG67MsOG7aH"><i class="fa fa-bar-chart"></i> View the 2019 basic report</a>
+            </p>
+
+            <div class="panel panel-info">
+                <div class="panel-body">
+                    <p class="text-info">
+                        <i class="fa fa-pull-left fa-3x fa-creative-commons"></i>
+                        <small>These works are licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</a>.</small>
+                    </p>
+                </div>
+            </div>
+
+            <hr />
+            <h3>2018</h3>
+            <p>With over 400 responses, the 2018 survey aimed to measure attitudes towards mental health
+                in the tech workplace, and examine the frequency of mental health disorders among tech workers.</p>
+            <p>
+                <a class="btn btn-primary" href="https://www.kaggle.com/osmihelp/osmi-mental-health-in-tech-survey-2018"><i class="fa fa-table"></i> Get the 2018 raw data</a>
+                <a class="btn btn-primary" href="https://osmi.typeform.com/report/xztgPT/NFu2PHjwsMUkkL3h"><i class="fa fa-bar-chart"></i> View the 2018 basic report</a>
+            </p>
+            <div class="panel panel-info">
+                <div class="panel-body">
+                    <p class="text-info">
+                        <i class="fa fa-pull-left fa-3x fa-creative-commons"></i>
+                        <small>These works are licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</a>.</small>
+                    </p>
+                </div>
+            </div>
+
+            <hr />
+
+            <h3>2017</h3>
+            <p>With over 756 responses, the 2017 survey aimed to measure attitudes towards mental health
+                in the tech workplace, and examine the frequency of mental health disorders among tech workers.</p>
+            <p>
+                <a class="btn btn-primary" href="https://www.kaggle.com/osmihelp/osmi-mental-health-in-tech-survey-2017"><i class="fa fa-table"></i> Get the 2017 raw data</a>
+                <a class="btn btn-primary" href="https://osmi.typeform.com/report/XYupsC/Jx7W"><i class="fa fa-bar-chart"></i> View the 2017 basic report</a>
+            </p>
+            <div class="panel panel-info">
+                <div class="panel-body">
+                    <p class="text-info">
+                        <i class="fa fa-pull-left fa-3x fa-creative-commons"></i>
+                        <small>These works are licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</a>.</small>
+                    </p>
+                </div>
+            </div>
+
+            <hr />
+
+            <h3>2016</h3>
+            <p>With over 1400 responses, the 2016 survey aimed to measure attitudes towards mental health
+                in the tech workplace, and examine the frequency of mental health disorders among tech workers.</p>
+            <p>
+                <a class="btn btn-primary" href="https://www.kaggle.com/osmi/mental-health-in-tech-2016"><i class="fa fa-table"></i> Get the 2016 raw data</a>
+                <a class="btn btn-primary" href="https://osmi.typeform.com/report/Ao6BTw/U76z"><i class="fa fa-bar-chart"></i> View the 2016 basic report</a>
+            </p>
+            <div class="panel panel-info">
+                <div class="panel-body">
+                    <p class="text-info">
+                        <i class="fa fa-pull-left fa-3x fa-creative-commons"></i>
+                        <small>These works are licensed under a <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</a>.</small>
+                    </p>
+                </div>
+            </div>
+
+            <hr />
+
+            <h3>2014</h3>
+            <p>With over 1200 responses, we believe the 2014 Mental Health in Tech Survey was the largest survey
+                done on mental health in the tech industry.</p>
+
+            <p>
+                <a class="btn btn-primary" href="https://docs.google.com/spreadsheets/d/1cr65P3ciL2tD4W4KOCTz4Ik67iD52S_DKHXypqgta2o/edit?usp=sharing"><i class="fa fa-table"></i> Get the 2014 raw data</a>
+                <a class="btn btn-primary" href="https://docs.google.com/forms/d/1FqpxZXORRNDQ4niSeqLx0Qy2VfUod_qlAvpnOyTEB9k/viewanalytics"><i class="fa fa-pie-chart"></i> View the 2014 basic report</a>
+                <a class="btn btn-primary" href="talks.html"><i class="fa fa-photo"></i> View talks using data</a>
+            </p>
+
+            <div class="panel panel-info">
+                <div class="panel-body">
+                    <p class="text-info">
+                        <i class="fa fa-pull-left fa-3x fa-creative-commons"></i>
+                        <small>These works are licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/deed.en_US">Creative Commons Attribution-ShareAlike 3.0 Unported License</a>.</small>
+                    </p>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+</div>
+
+
+<div class="container-fluid footer-container" id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-3">
+                <h3>Contact</h3>
+                <ul class="contact-list fa-ul">
+                    <li class="contact-list-item"><i class="fa-li fa fa-twitter-square"></i>
+                        <a href="https://twitter.com/OSMHhelp" target="_blank">OSMH on Twitter</a></li>
+                    <li class="contact-list-item"><i class="fa-li fa fa-facebook-square"></i>
+                        <a href="https://www.facebook.com/osmihelp" target="_blank">OSMH on Facebook</a></li>
+                    <li class="contact-list-item"><i class="fa-li fa fa-youtube"></i>
+                        <a href="https://www.youtube.com/channel/UCBF9RcJ2o56UYO3kBqdKlHg" target="_blank">OSMH on YouTube</a></li>
+                    <li class="contact-list-item"><i class="fa-li fa fa-linkedin"></i>
+                        <a href="https://www.linkedin.com/company-beta/13196772/" target="_blank">OSMH on LinkedIn</a></li>
+                    <li class="contact-list-item"><i class="fa-li fa fa-envelope-o"></i>
+                        <a href="/cdn-cgi/l/email-protection#2e474048416e415d4347464b425e00415c49">e-mail OSMH</a></li>
+                </ul>
+            </div>
+            <div class="col-sm-3">
+                <h3>Partners in Crime</h3>
+                <ul class="contact-list fa-ul">
+                    <li class="contact-list-item">
+                        <i class="fa-li fa fa-chevron-circle-right"></i>
+                        <a href="http://mhprompt.org/" target="_blank">Prompt</a>
+                    </li>
+                    <li class="contact-list-item">
+                        <i class="fa-li fa fa-chevron-circle-right"></i>
+                        <a href="https://wphugs.org/" target="_blank">WPHugs</a>
+                    </li>
+                    <li class="contact-list-item">
+                        <i class="fa-li fa fa-chevron-circle-right"></i>
+                        <a href="http://baugues.com/depression" target="_blank">Greg Baugues</a>
+                    </li>
+                    <li class="contact-list-item">
+                        <i class="fa-li fa fa-chevron-circle-right"></i>
+                        <a href="http://BlueHackers.org" target="_blank">BlueHackers</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="col-sm-6">
+                <h3>Search</h3>
+                <form role="search" action="https://osmhhelp.org/search">
+                    <input type="text" name="q" class="form-control" value="" placeholder="Search">
+                </form>
+
+                <h3>Sign-up for the mailing list</h3>
+                <form action="https://osmihelp.us14.list-manage.com/subscribe/post?u=427d54368a38aa25fb5086ae6&amp;id=161d25a171" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
+                    <div class="input-group">
+                        <input type="email" value="" name="EMAIL" class="form-control" id="mce-EMAIL" placeholder="email address" required>
+                                <span class="input-group-btn">
+                                    <input type="submit" value="Subscribe" name="subscribe" id="mc-embedded-subscribe" class="btn btn-success">
+                                </span>
+                    </div><!-- /input-group -->
+
+                    <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
+                    <div style="position: absolute; left: -5000px;"><input type="text" name="b_427d54368a38aa25fb5086ae6_161d25a171" tabindex="-1" value=""></div>
+                    <div class="clear"></div>
+                </form>
+                <hr>
+                <a class="btn btn-success btn-lg btn-block" href="donate.html">Donate Now!</a>
+
+            </div>
+        </div>
+        <div class="row row-fineprint">
+            <div class="col-md-6">
+                <p>Unless otherwise noted, the content of this web site is copyright &copy; 2015-2022 Open Sourcing Mental Health, and is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.</p>
+            </div>
+            <div class="col-md-6">
+                <p>Open Sourcing Mental Health is a non-profit Indiana corporation with 501(c)(3) tax-exempt status. <strong>EIN: 81-3587896</strong>.
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/bower_components/jquery/dist/jquery.min.js"></script>
+<script src="assets/bower_components/cookies-js/dist/cookies.min.js"></script>
+<script src="assets/bower_components/jquery.scrollTo/jquery.scrollTo.min.js"></script>
+<script src="assets/bower_components/jquery.localScroll/jquery.localScroll.min.js"></script>
+<script src="assets/bower_components/bootstrap/dist/js/bootstrap.min.js"></script>
+<script src="assets/bower_components/bootbox.js/bootbox.js"></script>
+<script src="assets/bower_components/vue/dist/vue.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vue-strap/1.0.3/vue-strap.js"></script>
+<script type="text/javascript" src="assets/js/audio.min.js"></script>
+<script type="text/javascript" src="assets/js/app.js"></script>
+<script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+                (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+            m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-92694519-1', 'auto');
+    ga('send', 'pageview');
+</script>
+
+<script>
+    // global JS stuff
+    $(document).ready(function() {
+        $.localScroll({
+            duration: 200,
+            offset: -75,
+            hash: true
+        });
+    });
+</script>
+
+<script>
+  (function (w,i,d,g,e,t,s) {w[d] = w[d]||[];t= i.createElement(g);
+    t.async=1;t.src=e;s=i.getElementsByTagName(g)[0];s.parentNode.insertBefore(t, s);
+  })(window, document, '_gscq','script','//widgets.getsitecontrol.com/83409/script.js');
+</script>
+
+
+
+</body>
+</html>

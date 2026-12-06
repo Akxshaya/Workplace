@@ -1,0 +1,16 @@
+year,topic,detail
+2014,question not in this year's survey: current_condition,column filled with 'Not asked'
+2014,age outside 18-75 set to missing,"9 rows, e.g. ['-29', '329', '99999999999', '-1726']"
+2016,age outside 18-75 set to missing,"5 rows, e.g. ['17', '99', '323', '3']"
+2017,question not in this year's survey: remote_work,column filled with 'Not asked'
+2018,question not in this year's survey: remote_work,column filled with 'Not asked'
+2019,question not in this year's survey: remote_work,column filled with 'Not asked'
+2019,age outside 18-75 set to missing,"1 rows, e.g. ['0']"
+2020,question not in this year's survey: remote_work,column filled with 'Not asked'
+2020,age outside 18-75 set to missing,"2 rows, e.g. ['5', '1']"
+2021,question not in this year's survey: remote_work,column filled with 'Not asked'
+2021,age outside 18-75 set to missing,"2 rows, e.g. ['11', '223']"
+2022,question not in this year's survey: remote_work,column filled with 'Not asked'
+2022,age outside 18-75 set to missing,"2 rows, e.g. ['2', '76']"
+2023,year excluded,"file has only 6 rows, all 'treated'; too small to compare"
+all,treatment_gap defined,1 = says 'Yes' to a current condition but no treatment; 0 = condition and treatment; blank = not 'Yes' or not asked (2014 has no condition question)
