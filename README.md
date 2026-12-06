@@ -3,7 +3,7 @@
 **What makes employees seek mental health treatment at work, and what gets in the way?**
 An end-to-end data analysis of 4,695 survey responses from tech workers (2014–2022), from messy raw files to an interactive dashboard and a set of HR recommendations.
 
-**See it live:** [Interactive dashboard on Tableau Public](YOUR-TABLEAU-LINK) · [Findings report (PDF)](reports/Mind_the_Workplace_findings.pdf)
+**See it live:** [Interactive dashboard on Tableau Public](YOUR-TABLEAU-LINK) · [Findings report (PDF)](reports/Mind the Workplace - Findings Report.pdf)
 
 ![Overview dashboard](dashboard/overview.png)
 
